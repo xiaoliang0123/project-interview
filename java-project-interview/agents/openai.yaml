@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java 与 Agent 简历和面试教练"
+  short_description: "从代码、技术片段或设计方案提炼可信简历，复盘 Java 与 Agent 项目并模拟面试"
+  default_prompt: "使用 $java-project-interview 根据我提供的材料生成简历要点，并针对关键缺口追问。"
